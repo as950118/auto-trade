@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "project_name": "AutoTrade Platform 일일 자동 점검",
   "teams": {
     "개발": {
@@ -69,5 +69,5 @@
       "team": "디자인"
     }
   ],
-  "issue_url": "https://github.com/as950118/auto-trade/issues/151"
+  "issue_url": "https://github.com/as950118/auto-trade/issues/152"
 }
